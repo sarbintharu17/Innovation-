@@ -1,5 +1,6 @@
 import React from 'react'
 import "./App.css"
+import {Link} from 'react-router-dom'
 
 export default function Header() {
   return (
@@ -11,7 +12,7 @@ export default function Header() {
             marginLeft: '20%',
             color: 'Red'
         }}>
-        <li>Home</li>
+        <li><Link to='/home'>Home</Link></li>
         <li>Contact</li>
         <li>About us</li>
         <li>Blogs</li>
