@@ -1,5 +1,5 @@
 import React from 'react'
-
+import { Link } from 'react-router-dom'
 export default function Daraz() {
 
     let daraz = [
@@ -73,6 +73,7 @@ export default function Daraz() {
             <h2 style ={{color :" #C76E00",margin:"0", marginTop:"5px"}}>{daraz.price}</h2>
             <span style ={{textDecoration :"line-through", fontsize:"5px", opacity:"60%"}}>{daraz.actualprice}</span>
             <h3 style={{margin:"0"}}>{daraz.discount}</h3>
+            <Link to='/daraz-info' state={daraz}>See More</Link>
 
             </div>
     ))}</div>
